@@ -152,10 +152,6 @@ This project helps you understand:
 - Neural network architectures from first principles
 - Trade-offs between different approaches
 
-## 📝 License
-
-MIT License - see LICENSE file for details
-
 ## 🙏 Acknowledgments
 
 - Inspired by various educational resources and papers
